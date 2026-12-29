@@ -145,7 +145,7 @@ struct DraftConfigurationStoreTests {
     
     @Test
     @MainActor
-    func updatgedConfigurationPersistsToDisk() throws {
+    func updatedConfigurationPersistsToDisk() throws {
         let temporaryDirectory = FileManager.default.temporaryDirectory
             .appendingPathComponent(UUID().uuidString)
         

@@ -38,7 +38,7 @@ final class DraftConfigurationStore {
         )
         
         let fileURL = draftClockDirectory
-            .appendingPathComponent("saved-draft.json")
+            .appendingPathComponent("saved-drafts.json")
         
         return try DraftConfigurationStore(fileURL: fileURL)
     }

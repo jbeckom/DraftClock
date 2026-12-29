@@ -1,5 +1,5 @@
 //
-//  SavedDraftConfiguratgionTests.swift
+//  SavedDraftConfigurationTests.swift
 //  DraftClock
 //
 //  Created by Joshua Beckom on 9/19/26.
@@ -9,7 +9,7 @@ import Foundation
 import Testing
 @testable import DraftClock
 
-struct SavedDraftConfiguratgionTests {
+struct SavedDraftConfigurationTests {
     
     @Test
     @MainActor
